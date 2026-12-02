@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window_bg">#FFFFFFFF</color>
+    <color name="icon_bg_blue">#FF1565C0</color>
+    <color name="icon_bg_green">#FF2E7D32</color>
+    <color name="icon_bg_red">#FFC62828</color>
+    <color name="icon_bg_orange">#FFEF6C00</color>
+    <color name="icon_bg_purple">#FF6A1B9A</color>
+    <color name="icon_bg_dark">#FF263238</color>
+</resources>
